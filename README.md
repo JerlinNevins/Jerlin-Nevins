@@ -10,14 +10,15 @@ building mobile applications using Flutter and Firebase.
 - 🔥 Exploring Firebase and API integration
 - 🚀 Working on AI Fashion Advisor
 
-## Tech Stack
+---
 
-- Dart
-- Flutter
-- Firebase
-- Cloud Firestore
-- Git
-- Android Studio
+## 🛠️ Tech Stack
+
+![Flutter](https://img.shields.io/badge/Flutter-blue?logo=flutter)
+![Dart](https://img.shields.io/badge/Dart-blue?logo=dart)
+![Firebase](https://img.shields.io/badge/Firebase-orange?logo=firebase)
+![GitHub](https://img.shields.io/badge/GitHub-black?logo=github)
+![Android Studio](https://img.shields.io/badge/Android_Studio-green?logo=androidstudio)
 
 ## Projects
 
